@@ -1,0 +1,15 @@
+{
+	"key.categories.p20n4kclient": "p20n4k client",
+	"key.p20n4kclient.menu": "Open p20n4k client Menu",
+	"key.p20n4kclient.noselfcobweb": "Toggle No Self Cobweb",
+	"key.p20n4kclient.breakthrough": "Toggle Break Through",
+	"key.p20n4kclient.cobwebplacer": "Toggle Cobweb Placer",
+	"key.p20n4kclient.koparkalever": "Toggle Auto Lever",
+	"key.p20n4kclient.fastplace": "Toggle FastPlace",
+	"key.p20n4kclient.nametags": "Toggle NameTags",
+	"key.p20n4kclient.tracers": "Toggle Tracers",
+	"key.p20n4kclient.nopush": "Toggle NoPush",
+	"key.p20n4kclient.fastbreak": "Toggle FastBreak",
+	"key.p20n4kclient.freecam": "Toggle Freecam",
+	"key.p20n4kclient.autopaint": "Toggle Auto Paint"
+}

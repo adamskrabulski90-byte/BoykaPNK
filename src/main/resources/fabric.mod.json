@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "p20n4kclient",
+	"version": "1.0.0",
+	"name": "p20n4k client",
+	"description": "PvP utility client for 1.21.4 Fabric with HUD & in-game module toggles. TikTok: p20n4k | YouTube: p20n4k",
+	"authors": [
+		"p20n4k"
+	],
+	"contact": {
+		"homepage": "https://www.youtube.com/@p20n4k"
+	},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"pl.p20n4kclient.P20n4kClientMod"
+		]
+	},
+	"mixins": [
+		"p20n4kclient.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.4",
+		"java": ">=21"
+	}
+}

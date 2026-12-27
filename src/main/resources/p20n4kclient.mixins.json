@@ -1,0 +1,31 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "pl.p20n4kclient.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ArmorFeatureRendererMixin",
+		"CameraMixin",
+		"ClientPlayerEntityAccessor",
+		"ClientPlayerEntityMixin",
+		"ClientPlayerInteractionManagerMixin",
+		"ClientPlayNetworkHandlerMixin",
+		"ClientWorldMixin",
+		"EntityMixin",
+		"EntityRendererMixin",
+		"GameMenuScreenMixin",
+		"GameOptionsMixin",
+		"GameRendererMixin",
+		"InGameHudMixin",
+		"KeyboardInputMixin",
+		"KeyBindingAccessor",
+		"MinecraftClientMixin",
+		"PressableWidgetMixin",
+		"ScreenMixin",
+		"TitleScreenMixin",
+		"WorldRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
