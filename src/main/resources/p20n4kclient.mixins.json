@@ -4,7 +4,6 @@
 	"package": "pl.p20n4kclient.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"ArmorFeatureRendererMixin",
 		"CameraMixin",
 		"ClientPlayerEntityAccessor",
 		"ClientPlayerEntityMixin",
