@@ -167,7 +167,7 @@ public final class P20n4kHudRenderer {
       float var5 = P20n4kClientState.HUD_SCALE.getValue();
       List<ClientModule> var6 = getVisibleModules(var2);
       if (!var6.isEmpty()) {
-         var6.sort(Comparator.comparingInt((var1x) -> getHudEntryWidth(var3, var1x)).reversed());
+         var6.sort(Comparator.comparingInt((ClientModule var1x) -> getHudEntryWidth(var3, var1x)).reversed());
          HudBox var7 = getArrayListBounds(var1, var2);
          float var8 = (float)var7.width / var5;
          boolean var9 = P20n4kClientState.arrayListX >= 0.5F;

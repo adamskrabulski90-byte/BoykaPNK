@@ -91,7 +91,7 @@ public abstract class ClientWorldMixin {
    }
 
    @Inject(
-      method = {"removeEntity(ILnet/minecraft/entity/Entity/RemovalReason;)V"},
+      method = {"removeEntity(ILnet/minecraft/entity/Entity$RemovalReason;)V"},
       at = {@At("HEAD")}
    )
    private void p20n4k$onRemoveEntity(int var1, net.minecraft.entity.Entity.RemovalReason var2, CallbackInfo var3) {

@@ -25,10 +25,11 @@ public class InGameHudMixin {
    private net.minecraft.client.MinecraftClient client;
 
    @Inject(
-      method = {"render(Lnet/minecraft/client/gui/DrawContext;F)V"},
+      method = {"render(Lnet/minecraft/client/gui/DrawContext;Lnet/minecraft/client/render/RenderTickCounter;)V"},
       at = {@At("HEAD")}
    )
-   private void p20n4k$renderWorldOverlays(net.minecraft.client.gui.DrawContext var1, float var2, CallbackInfo var3) {
+   private void p20n4k$renderWorldOverlays(net.minecraft.client.gui.DrawContext var1, net.minecraft.client.render.RenderTickCounter p20tc, CallbackInfo var3) {
+      float var2 = p20tc.getTickDelta(false);
       if (this.client != null && !this.client.options.hudHidden && !(this.client.currentScreen instanceof P20n4kHudEditorScreen)) {
          TracersRenderer.render(var1, this.client, var2);
          NameTagsRenderer.render(var1, this.client, var2);
@@ -37,10 +38,11 @@ public class InGameHudMixin {
    }
 
    @Inject(
-      method = {"render(Lnet/minecraft/client/gui/DrawContext;F)V"},
+      method = {"render(Lnet/minecraft/client/gui/DrawContext;Lnet/minecraft/client/render/RenderTickCounter;)V"},
       at = {@At("TAIL")}
    )
-   private void p20n4k$onRenderHud(net.minecraft.client.gui.DrawContext var1, float var2, CallbackInfo var3) {
+   private void p20n4k$onRenderHud(net.minecraft.client.gui.DrawContext var1, net.minecraft.client.render.RenderTickCounter p20tc, CallbackInfo var3) {
+      float var2 = p20tc.getTickDelta(false);
       P20n4kHudRenderer.render(var1, var2);
       if (this.client != null && this.client.currentScreen == null) {
          ServerJoinLogic.renderOverlay(var1, this.client);

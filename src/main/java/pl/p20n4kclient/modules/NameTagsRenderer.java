@@ -36,7 +36,7 @@ public final class NameTagsRenderer {
                }
             }
 
-            var9.sort(Comparator.comparingDouble((var2x) -> var2x.getLerpedPos(var2).squaredDistanceTo(var8)).reversed());
+            var9.sort(Comparator.comparingDouble((net.minecraft.client.network.AbstractClientPlayerEntity var2x) -> var2x.getLerpedPos(var2).squaredDistanceTo(var8)).reversed());
 
             for(net.minecraft.client.network.AbstractClientPlayerEntity var15 : (Iterable<net.minecraft.client.network.AbstractClientPlayerEntity>)(Iterable<?>)var9) {
                renderPlayerTag(var0, var1, var15, var8, var2);

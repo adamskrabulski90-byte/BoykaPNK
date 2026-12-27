@@ -49,11 +49,11 @@ public class GameRendererMixin {
    }
 
    @Inject(
-      method = {"renderHand(Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/Camera;F)V"},
+      method = {"renderHand(Lnet/minecraft/client/render/Camera;FLorg/joml/Matrix4f;)V"},
       at = {@At("HEAD")},
       cancellable = true
    )
-   private void p20n4k$hideHandInFreecam(net.minecraft.client.util.math.MatrixStack var1, net.minecraft.client.render.Camera var2, float var3, CallbackInfo var4) {
+   private void p20n4k$hideHandInFreecam(net.minecraft.client.render.Camera var2, float var3, org.joml.Matrix4f p20m, CallbackInfo var4) {
       if (FreecamLogic.isActive()) {
          var4.cancel();
       }
@@ -61,10 +61,10 @@ public class GameRendererMixin {
    }
 
    @Inject(
-      method = {"render(FJZ)V"},
+      method = {"render(Lnet/minecraft/client/render/RenderTickCounter;Z)V"},
       at = {@At("TAIL")}
    )
-   private void p20n4k$onRenderEnd(float var1, long var2, boolean var4, CallbackInfo var5) {
+   private void p20n4k$onRenderEnd(net.minecraft.client.render.RenderTickCounter var1, boolean var4, CallbackInfo var5) {
       net.minecraft.client.MinecraftClient var7 = this.client;
       if (var7 instanceof FastPlaceClientAccess var6) {
          var6.p20n4k$tryFramePlace();

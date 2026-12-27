@@ -113,7 +113,7 @@ public final class CombatVisualsLogic {
             RenderSystem.disableCull();
             RenderSystem.enableDepthTest();
             RenderSystem.depthMask(false);
-            RenderSystem.setShader(net.minecraft.client.render.ShaderProgramKeys.POSITION_COLOR);
+            RenderSystem.setShader(net.minecraft.client.gl.ShaderProgramKeys.POSITION_COLOR);
             net.minecraft.client.render.BufferBuilder var16 = net.minecraft.client.render.Tessellator.getInstance().begin(net.minecraft.client.render.VertexFormat.DrawMode.TRIANGLES, net.minecraft.client.render.VertexFormats.POSITION_COLOR);
             
             boolean var17 = false;

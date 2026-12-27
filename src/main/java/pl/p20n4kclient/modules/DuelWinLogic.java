@@ -129,7 +129,7 @@ public final class DuelWinLogic {
                RenderSystem.disableCull();
                RenderSystem.enableDepthTest();
                RenderSystem.depthMask(false);
-               RenderSystem.setShader(net.minecraft.client.render.ShaderProgramKeys.POSITION_COLOR);
+               RenderSystem.setShader(net.minecraft.client.gl.ShaderProgramKeys.POSITION_COLOR);
                net.minecraft.client.render.BufferBuilder var12 = net.minecraft.client.render.Tessellator.getInstance().begin(net.minecraft.client.render.VertexFormat.DrawMode.TRIANGLES, net.minecraft.client.render.VertexFormats.POSITION_COLOR);
                
                float var13 = (float)(posX - var2.x);

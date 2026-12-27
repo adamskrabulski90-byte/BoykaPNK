@@ -101,8 +101,8 @@ public class ClientPlayNetworkHandlerMixin {
    )
    private void p20n4k$onOverlayMessage(net.minecraft.network.packet.s2c.play.OverlayMessageS2CPacket var1, CallbackInfo var2) {
       net.minecraft.client.MinecraftClient var3 = net.minecraft.client.MinecraftClient.getInstance();
-      if (var3 != null && var3.isOnThread() && var1 != null && var1.content() != null) {
-         KillSoundLogic.onChatMessage(var3, var1.content().getString());
+      if (var3 != null && var3.isOnThread() && var1 != null && var1.text() != null) {
+         KillSoundLogic.onChatMessage(var3, var1.text().getString());
       }
    }
 

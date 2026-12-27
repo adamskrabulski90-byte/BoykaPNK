@@ -199,7 +199,7 @@ public final class TrapDetectorLogic {
          RenderSystem.blendFuncSeparate(com.mojang.blaze3d.platform.GlStateManager.SrcFactor.SRC_ALPHA, com.mojang.blaze3d.platform.GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA, com.mojang.blaze3d.platform.GlStateManager.SrcFactor.ONE, com.mojang.blaze3d.platform.GlStateManager.DstFactor.ZERO);
          RenderSystem.disableDepthTest();
          RenderSystem.disableCull();
-         RenderSystem.setShader(net.minecraft.client.render.ShaderProgramKeys.POSITION_COLOR);
+         RenderSystem.setShader(net.minecraft.client.gl.ShaderProgramKeys.POSITION_COLOR);
          double var24 = (double)0.5F + (double)0.5F * Math.sin((double)System.nanoTime() / (double)1.6E8F);
          float var7 = 1.0F;
          float var8 = (float)(0.2 + 0.3 * var24);

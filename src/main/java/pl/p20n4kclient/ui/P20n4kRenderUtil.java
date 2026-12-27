@@ -43,7 +43,7 @@ public final class P20n4kRenderUtil {
          RenderSystem.enableBlend();
          RenderSystem.defaultBlendFunc();
          RenderSystem.disableCull();
-         RenderSystem.setShader(net.minecraft.client.render.ShaderProgramKeys.POSITION_COLOR);
+         RenderSystem.setShader(net.minecraft.client.gl.ShaderProgramKeys.POSITION_COLOR);
          net.minecraft.client.render.BufferBuilder var13 = net.minecraft.client.render.Tessellator.getInstance().begin(net.minecraft.client.render.VertexFormat.DrawMode.TRIANGLES, net.minecraft.client.render.VertexFormats.POSITION_COLOR);
          
 
@@ -73,7 +73,7 @@ public final class P20n4kRenderUtil {
          RenderSystem.enableBlend();
          RenderSystem.defaultBlendFunc();
          RenderSystem.disableCull();
-         RenderSystem.setShader(net.minecraft.client.render.ShaderProgramKeys.POSITION_COLOR);
+         RenderSystem.setShader(net.minecraft.client.gl.ShaderProgramKeys.POSITION_COLOR);
          net.minecraft.client.render.BufferBuilder var15 = net.minecraft.client.render.Tessellator.getInstance().begin(net.minecraft.client.render.VertexFormat.DrawMode.TRIANGLES, net.minecraft.client.render.VertexFormats.POSITION_COLOR);
          
 
@@ -108,7 +108,7 @@ public final class P20n4kRenderUtil {
          RenderSystem.enableBlend();
          RenderSystem.defaultBlendFunc();
          RenderSystem.disableCull();
-         RenderSystem.setShader(net.minecraft.client.render.ShaderProgramKeys.POSITION_COLOR);
+         RenderSystem.setShader(net.minecraft.client.gl.ShaderProgramKeys.POSITION_COLOR);
          net.minecraft.client.render.BufferBuilder var17 = net.minecraft.client.render.Tessellator.getInstance().begin(net.minecraft.client.render.VertexFormat.DrawMode.TRIANGLES, net.minecraft.client.render.VertexFormats.POSITION_COLOR);
          
 
@@ -134,7 +134,7 @@ public final class P20n4kRenderUtil {
          RenderSystem.enableBlend();
          RenderSystem.defaultBlendFunc();
          RenderSystem.disableCull();
-         RenderSystem.setShader(net.minecraft.client.render.ShaderProgramKeys.POSITION_COLOR);
+         RenderSystem.setShader(net.minecraft.client.gl.ShaderProgramKeys.POSITION_COLOR);
          net.minecraft.client.render.BufferBuilder var6 = net.minecraft.client.render.Tessellator.getInstance().begin(net.minecraft.client.render.VertexFormat.DrawMode.TRIANGLES, net.minecraft.client.render.VertexFormats.POSITION_COLOR);
          
 
@@ -168,7 +168,7 @@ public final class P20n4kRenderUtil {
          RenderSystem.enableBlend();
          RenderSystem.defaultBlendFunc();
          RenderSystem.disableCull();
-         RenderSystem.setShader(net.minecraft.client.render.ShaderProgramKeys.POSITION_COLOR);
+         RenderSystem.setShader(net.minecraft.client.gl.ShaderProgramKeys.POSITION_COLOR);
          net.minecraft.client.render.BufferBuilder var15 = net.minecraft.client.render.Tessellator.getInstance().begin(net.minecraft.client.render.VertexFormat.DrawMode.TRIANGLES, net.minecraft.client.render.VertexFormats.POSITION_COLOR);
          
          vertexColor(var15, var14, var1 + var12, var2 + var13, var6);

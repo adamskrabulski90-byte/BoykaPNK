@@ -21,22 +21,22 @@ import pl.p20n4kclient.ui.ProjectionHelper;
 @Mixin({net.minecraft.client.render.WorldRenderer.class})
 public class WorldRendererMixin {
    @Inject(
-      method = {"render(Lnet/minecraft/client/util/math/MatrixStack;FJZLnet/minecraft/client/render/Camera;Lnet/minecraft/client/render/GameRenderer;Lnet/minecraft/client/render/LightmapTextureManager;Lorg/joml/Matrix4f;)V"},
+      method = {"render(Lnet/minecraft/client/util/ObjectAllocator;Lnet/minecraft/client/render/RenderTickCounter;ZLnet/minecraft/client/render/Camera;Lnet/minecraft/client/render/GameRenderer;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;)V"},
       at = {@At("HEAD")}
    )
-   private void p20n4k$captureProjectionMatrices(net.minecraft.client.util.math.MatrixStack var1, float var2, long var3, boolean var5, net.minecraft.client.render.Camera var6, net.minecraft.client.render.GameRenderer var7, net.minecraft.client.render.LightmapTextureManager var8, Matrix4f var9, CallbackInfo var10) {
-      ProjectionHelper.capture(var1.peek().getPositionMatrix(), var9, var6.getPos());
+   private void p20n4k$captureProjectionMatrices(net.minecraft.client.util.ObjectAllocator p20a, net.minecraft.client.render.RenderTickCounter p20tc, boolean var5, net.minecraft.client.render.Camera var6, net.minecraft.client.render.GameRenderer var7, Matrix4f p20pos, Matrix4f var9, CallbackInfo var10) {
+      ProjectionHelper.capture(p20pos, var9, var6.getPos());
    }
 
    @Inject(
-      method = {"render(Lnet/minecraft/client/util/math/MatrixStack;FJZLnet/minecraft/client/render/Camera;Lnet/minecraft/client/render/GameRenderer;Lnet/minecraft/client/render/LightmapTextureManager;Lorg/joml/Matrix4f;)V"},
+      method = {"render(Lnet/minecraft/client/util/ObjectAllocator;Lnet/minecraft/client/render/RenderTickCounter;ZLnet/minecraft/client/render/Camera;Lnet/minecraft/client/render/GameRenderer;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;)V"},
       at = {@At("RETURN")}
    )
-   private void p20n4k$renderCombatVisuals(net.minecraft.client.util.math.MatrixStack var1, float var2, long var3, boolean var5, net.minecraft.client.render.Camera var6, net.minecraft.client.render.GameRenderer var7, net.minecraft.client.render.LightmapTextureManager var8, Matrix4f var9, CallbackInfo var10) {
-      CombatVisualsLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), var2);
-      TrapDetectorLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), var2);
-      ArmorDuraLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), var2);
-      KillAnimationLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), var2);
-      DuelWinLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), var2);
+   private void p20n4k$renderCombatVisuals(net.minecraft.client.util.ObjectAllocator p20a, net.minecraft.client.render.RenderTickCounter p20tc, boolean var5, net.minecraft.client.render.Camera var6, net.minecraft.client.render.GameRenderer var7, Matrix4f p20pos, Matrix4f var9, CallbackInfo var10) {
+      CombatVisualsLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), p20tc.getTickDelta(false));
+      TrapDetectorLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), p20tc.getTickDelta(false));
+      ArmorDuraLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), p20tc.getTickDelta(false));
+      KillAnimationLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), p20tc.getTickDelta(false));
+      DuelWinLogic.renderWorld(net.minecraft.client.MinecraftClient.getInstance(), ProjectionHelper.getModelView(), ProjectionHelper.getCameraPos(), p20tc.getTickDelta(false));
    }
 }
