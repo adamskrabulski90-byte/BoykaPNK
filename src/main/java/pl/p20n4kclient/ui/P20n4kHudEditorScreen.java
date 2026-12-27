@@ -9,6 +9,10 @@ import pl.p20n4kclient.P20n4kClientState;
 import pl.p20n4kclient.P20n4kConfig;
 
 public class P20n4kHudEditorScreen extends net.minecraft.client.gui.screen.Screen {
+   @Override
+   public void blur() {
+   }
+
    private final net.minecraft.client.gui.screen.Screen parent;
    private DragTarget dragTarget;
    private double dragOffsetX;

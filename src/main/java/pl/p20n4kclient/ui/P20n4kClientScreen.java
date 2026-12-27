@@ -30,6 +30,10 @@ import pl.p20n4kclient.settings.FloatSetting;
 import pl.p20n4kclient.settings.ModuleSetting;
 
 public class P20n4kClientScreen extends net.minecraft.client.gui.screen.Screen {
+   @Override
+   public void blur() {
+   }
+
    private static final String TIKTOK_URL = "https://www.tiktok.com/@p20n4k";
    private static final String YOUTUBE_URL = "https://www.youtube.com/@p20n4k";
    private static final String DC_TIERLISTA_URL = "https://discord.gg/ADApRnpm5k";

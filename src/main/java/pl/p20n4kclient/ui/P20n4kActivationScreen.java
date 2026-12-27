@@ -20,6 +20,10 @@ import pl.p20n4kclient.P20n4kConfig;
 import pl.p20n4kclient.modules.P20n4kAudioUtil;
 
 public class P20n4kActivationScreen extends net.minecraft.client.gui.screen.Screen {
+   @Override
+   public void blur() {
+   }
+
    private static final int CARD_BG = -334952179;
    private static final int HEADER_BG = -15724264;
    private static final int TEXT_WHITE = -657155;
