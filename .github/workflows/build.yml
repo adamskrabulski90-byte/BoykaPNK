@@ -1,0 +1,28 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.11.1' }
+      - name: Przemapowanie nazw na 1.21.4
+        run: |
+          curl -sSfLo yarn.jar https://maven.fabricmc.net/net/fabricmc/yarn/1.21.4+build.8/yarn-1.21.4+build.8-v2.jar
+          unzip -o yarn.jar mappings/mappings.tiny
+          python3 remap.py mappings/mappings.tiny
+      - name: Kompilacja
+        run: |
+          set -o pipefail
+          gradle build --no-daemon 2>&1 | tee build-log.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wynik
+          path: |
+            build-log.txt
+            build/libs/*.jar
+            src/main/java
